@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/Programowanie Obiektowe.iml" filepath="$PROJECT_DIR$/.idea/Programowanie Obiektowe.iml" />
+      <module fileurl="file://$PROJECT_DIR$/cwiczenia2/cwiczenia2.iml" filepath="$PROJECT_DIR$/cwiczenia2/cwiczenia2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/cwiczenie3/cwiczenie3.iml" filepath="$PROJECT_DIR$/cwiczenie3/cwiczenie3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/cwieczenie4/cwieczenie4.iml" filepath="$PROJECT_DIR$/cwieczenie4/cwieczenie4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/intro/intro.iml" filepath="$PROJECT_DIR$/intro/intro.iml" />
+      <module fileurl="file://$PROJECT_DIR$/intro25/intro25.iml" filepath="$PROJECT_DIR$/intro25/intro25.iml" />
+      <module fileurl="file://$PROJECT_DIR$/testowyProjekt/testowyProjekt.iml" filepath="$PROJECT_DIR$/testowyProjekt/testowyProjekt.iml" />
+      <module fileurl="file://$PROJECT_DIR$/wstep/wstep.iml" filepath="$PROJECT_DIR$/wstep/wstep.iml" />
+    </modules>
+  </component>
+</project>
